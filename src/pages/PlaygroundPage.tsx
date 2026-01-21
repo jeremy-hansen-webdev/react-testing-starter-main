@@ -1,9 +1,11 @@
-import SearchBox from "../components/SearchBox";
+import { Toaster } from "react-hot-toast";
+import ToastDemo from "../components/ToastDemo";
 
 const PlaygroundPage = () => {
   return (
     <div>
-      <SearchBox onChange={(text) => console.log(text)} />
+      <ToastDemo />
+      <Toaster />
     </div>
   );
 };

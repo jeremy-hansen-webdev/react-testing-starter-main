@@ -1,12 +1,9 @@
-import React from "react";
-import ExpandableText from "../components/ExpandableText";
-const words = "a".repeat(500
-  
-);
+import SearchBox from "../components/SearchBox";
+
 const PlaygroundPage = () => {
   return (
     <div>
-      <ExpandableText text={words} />
+      <SearchBox onChange={(text) => console.log(text)} />
     </div>
   );
 };

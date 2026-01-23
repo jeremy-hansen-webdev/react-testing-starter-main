@@ -14,7 +14,7 @@ describe("SearchBox", () => {
     };
   };
 
-  it("should console.log the value in text box on enter", async () => {
+  it("should console.log the value in text box on enter", () => {
     const { input } = renderSearchBox();
 
     expect(input).toBeInTheDocument();

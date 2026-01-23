@@ -1,11 +1,12 @@
-import OrderStatusSelector from "../components/OrderStatusSelector";
+import OrderStatusSelector from '../components/OrderStatusSelector'
+import BrowseProducts from './BrowseProductsPage'
 
 const PlaygroundPage = () => {
   return (
     <div>
-      <OrderStatusSelector onChange={console.log} />
+      <BrowseProducts />
     </div>
-  );
-};
+  )
+}
 
-export default PlaygroundPage;
+export default PlaygroundPage

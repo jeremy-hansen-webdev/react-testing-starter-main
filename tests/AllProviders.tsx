@@ -1,4 +1,5 @@
 import { QueryClient, QueryClientProvider } from 'react-query'
+import { Theme } from '@radix-ui/themes'
 
 const AllProviders: React.FC<React.PropsWithChildren> = ({ children }) => {
   const client = new QueryClient({
@@ -11,7 +12,7 @@ const AllProviders: React.FC<React.PropsWithChildren> = ({ children }) => {
 
   return (
     <QueryClientProvider client={client}>
-      {children}
+      <Theme>{children}</Theme>
     </QueryClientProvider>
   )
 }
